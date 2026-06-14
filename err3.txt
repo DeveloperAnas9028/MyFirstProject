@@ -1,0 +1,17 @@
+C:\Users\asedi\OneDrive\Desktop\Project\shoes-store\node_modules\pptxgenjs\dist\pptxgen.cjs.js:2201
+        throw new Error('Missing/Invalid shape parameter! Example: `addShape(pptxgen.shapes.LINE, {x:1, y:1, w:1, h:1});`');
+              ^
+
+Error: Missing/Invalid shape parameter! Example: `addShape(pptxgen.shapes.LINE, {x:1, y:1, w:1, h:1});`
+    at addShapeDefinition (C:\Users\asedi\OneDrive\Desktop\Project\shoes-store\node_modules\pptxgenjs\dist\pptxgen.cjs.js:2201:15)
+    at Slide.addShape (C:\Users\asedi\OneDrive\Desktop\Project\shoes-store\node_modules\pptxgenjs\dist\pptxgen.cjs.js:2880:9)
+    at createPPT (C:\Users\asedi\OneDrive\Desktop\Project\shoes-store\generate_viva_ppt.cjs:57:12)
+    at Object.<anonymous> (C:\Users\asedi\OneDrive\Desktop\Project\shoes-store\generate_viva_ppt.cjs:257:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+
+Node.js v22.21.0

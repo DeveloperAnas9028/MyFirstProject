@@ -1,0 +1,17 @@
+C:\Users\asedi\OneDrive\Desktop\Project\shoes-store\node_modules\pptxgenjs\dist\pptxgen.cjs.js:2620
+    newObject.text.forEach(item => (item.options = cleanOpts(item.options || {})));
+                                                 ^
+
+TypeError: Cannot create property 'options' on string '• Registration & Login Pipeline'
+    at C:\Users\asedi\OneDrive\Desktop\Project\shoes-store\node_modules\pptxgenjs\dist\pptxgen.cjs.js:2620:50
+    at Array.forEach (<anonymous>)
+    at addTextDefinition (C:\Users\asedi\OneDrive\Desktop\Project\shoes-store\node_modules\pptxgenjs\dist\pptxgen.cjs.js:2620:20)
+    at Slide.addText (C:\Users\asedi\OneDrive\Desktop\Project\shoes-store\node_modules\pptxgenjs\dist\pptxgen.cjs.js:2902:9)
+    at createPPT (C:\Users\asedi\OneDrive\Desktop\Project\shoes-store\generate_viva_ppt.cjs:144:12)
+    at Object.<anonymous> (C:\Users\asedi\OneDrive\Desktop\Project\shoes-store\generate_viva_ppt.cjs:284:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+
+Node.js v22.21.0
